@@ -1,7 +1,7 @@
 
 # Hi there, I'm Franck Abdiel 👋
 
-## 💼 C#/.NET Developer & DevSecOps Engineer | Software Engineering Apprentice
+## 💼 C#/.NET|JAVA Developer & DevSecOps Engineer | Software Engineering 
 
 I'm a software engineer passionate about building **secure, scalable applications** and implementing **DevSecOps best practices**. Currently combining development and security operations to deliver robust cloud-native solutions.
 
@@ -14,7 +14,7 @@ I'm a software engineer passionate about building **secure, scalable application
 ### 💼 Professional Experience
 **Java Developer** @ **Vinci Energies** _(6-month Internship)_  
 - Built backend services using **Spring Boot** and RESTful APIs
-- Developed enterprise solutions for energy sector applications
+- Developed enterprise solutions for transport sector applications
 - Collaborated on full-stack development projects
 
 ### 🚀 What I Build
@@ -34,7 +34,7 @@ I'm a software engineer passionate about building **secure, scalable application
 **Frontend & Full-Stack**  
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
 
 **DevSecOps & Cloud**  
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
@@ -44,6 +44,7 @@ I'm a software engineer passionate about building **secure, scalable application
 **Databases**  
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
 
 **Architecture Patterns**  
 Microservices • Domain-Driven Design (DDD) • Hexagonal Architecture • REST APIs
@@ -53,14 +54,13 @@ Microservices • Domain-Driven Design (DDD) • Hexagonal Architecture • REST
 #### 🌱 [Enershare Platform](https://github.com/Franck-maker/Enershare_Platform)
 Peer-to-peer energy trading platform built with microservices architecture, DDD, and hexagonal design patterns.
 
-#### ☸️ [Kubernetes Minikube Lab](https://github.com/Franck-maker/kubernetes-minikube)
-Production-ready Kubernetes deployment guide with LoadBalancer services and Ingress configuration.
+#### ☸️ [CloudNative Banking Project](https://github.com/Franck-maker/CloudNativeBankingSystem.git)
+Architected and deployed a highly available, polyglot microservices banking platform (Java 21, SpringBoot, Node.js, Angular) on K8s.
+The application acts as a core ledger, processing ACID-compliant financial transfers and triggering real-time, asynchronous transaction alerts.
 
 #### 🔐 [Secure Coding App](https://github.com/Franck-maker/Secure-coding-app)
 Security-focused Next.js application demonstrating secure development practices.
 
-#### 📦 [Logistics Shipping Rates](https://github.com/Franck-maker/LogisticsShippingRates)
-Logistics management system for shipping rate calculations.
 
 ### 🌱 Currently Learning
 - Advanced DevSecOps practices and security automation
@@ -73,15 +73,4 @@ Logistics management system for shipping rate calculations.
 
 ---
 
-💡 _Open to collaborating on innovative projects in DevSecOps, cloud-native development, and distributed systems!_
-
-![Profile Views](https://komarev.com/ghpvc/?username=Franck-maker&color=blue)
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 
