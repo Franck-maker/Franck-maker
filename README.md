@@ -6,16 +6,10 @@
 I'm a software engineer passionate about building **secure, scalable applications** and implementing **DevSecOps best practices**. Currently combining development and security operations to deliver robust cloud-native solutions.
 
 ### 🔭 Current Role
-**DevSecOps & C#/.NET Developer** @ **Natixis** _(Apprenticeship)_  
-- Developing secure .NET applications with a focus on financial services
+**Software Engineer & DevSecOps** @ **Natixis**  
+- Developing secure  applications with a focus on financial services
 - Implementing DevSecOps pipelines and security automation
 - Working with cloud infrastructure and containerization technologies
-
-### 💼 Professional Experience
-**Java Developer** @ **Vinci Energies** _(6-month Internship)_  
-- Built backend services using **Spring Boot** and RESTful APIs
-- Developed enterprise solutions for transport sector applications
-- Collaborated on full-stack development projects
 
 ### 🚀 What I Build
 - 🏗️ **Distributed Systems**: Microservices architectures with DDD and hexagonal patterns
